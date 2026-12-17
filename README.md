@@ -37,5 +37,37 @@ Példa: Az A csomóponttól a C csomópontig a legdrágább útvonal: A –> B �
 e) Az irányított gráf megvalósítása a d) pontban leírt feladat alapján (legdrágább és legolcsóbb útvonal keresése).
 f) A gráf vizuális megjelenítése.
 Töltsétek ki a méréseket összefoglaló táblázatot.
+
+Week 4-5 - DFS - mélységi bejárás
+a) A DFS-algoritmus megismerése a bináris fákban történő inorder, preorder, postorder bejárások implementálásával. 
+
+b) Detektáljuk a köröket egy gráfban (irányított és irányítatlan gráfok esetén). 
+
+c) Olvass utána a directed acyclic graph (DAG) és valósítsd meg a topológiai rendezést.
+
+d) Jelenítsük meg az összes útvonalat két csomópont között DFS segítségével. 
+
+e) Valósítsa meg a Flood Fill algoritmust DFS segítségével, és szimulálja az algoritmust színekkel. 
+f) A gráf vizuális megjelenítése.
+Töltsétek ki a méréseket összefoglaló táblázatot.
+
+
+ Week 6
+Implementaljatok a kovetkezo alpontok egyiket:
+
+1. Roy-Warschall (max jegy 6)
+
+2. Prim (max jegy 8)
+
+3 Kruskal (max jegy 8)
+
+4. Prim + Kruskal (egyeb osszehasonlitasok: eredet, elonyok es hatranyok, peldak alkalmazasi teruletekrol (cikkek)) (max jegy 10) 
+Töltsétek ki a méréseket összefoglaló táblázatot.
+Extra:
+Travelling Salesman Problem (TSP) (dynamic programing) Travelling Salesman Problem - GeeksforGeeks
+Swarm Intelligence Algorithms: Swarm Intelligence Algorithms: Three Python Implementations
+Travelling Salesman Problem - GeeksforGeeks
+Your All-in-One Learning Portal: GeeksforGeeks is a comprehensive educational platform that empowers learners across domains-spanning computer science and programming, school education, upskilling,...
+ 
  
  
